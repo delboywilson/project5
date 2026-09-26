@@ -23,28 +23,28 @@
   "homepage": "https://github.com/delboywilson/project5#readme",
   "dependencies": {
     "autoprefixer": "^10.2.5",
-    "bcrypt": "^5.0.1",
+    "bcrypt": "^6.0.0",
     "bootstrap": "^4.6.0",
     "dotenv": "^8.2.0",
-    "ejs": "^3.1.6",
-    "express": "^4.17.1",
+    "ejs": "^6.0.1",
+    "express": "^4.22.0",
     "express-ejs-layouts": "^2.5.0",
     "express-flash": "0.0.2",
-    "express-session": "^1.17.1",
+    "express-session": "^1.19.0",
     "express-validator": "^6.10.0",
     "jquery": "^3.6.0",
-    "jquery-validation": "^1.19.3",
-    "jsdom": "^16.5.0",
+    "jquery-validation": "^1.20.0",
+    "jsdom": "^16.7.0",
     "local": "^0.3.3",
     "method-override": "^3.0.0",
-    "morgan": "^1.10.0",
-    "passport": "^0.4.1",
+    "morgan": "^1.11.0",
+    "passport": "^0.6.0",
     "passport-facebook": "^3.0.0",
     "passport-local": "^1.0.0",
     "pg": "^8.5.1",
-    "pg-promise": "^10.9.4"
+    "pg-promise": "^11.5.5"
   },
   "devDependencies": {
-    "nodemon": "^2.0.7"
+    "nodemon": "^3.1.14"
   }
 }
